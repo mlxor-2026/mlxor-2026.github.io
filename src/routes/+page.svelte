@@ -6,6 +6,13 @@
 	import Intro from '../content/intro.md';
 	import Call from '../content/call.md';
 	import PCmembers from '../content/pc-members.md';
+	import papers from '$lib/data/papers.json';
+
+	const awardPresentations = [
+		{ start: '14:15', end: '14:25', id: 'zIDGD4nf3t' },
+		{ start: '14:25', end: '14:35', id: 'CnvAVlZwsp' },
+		{ start: '14:35', end: '14:45', id: 'MKSZ4CtkrU' }
+	].map((slot) => ({ ...slot, paper: papers.find((paper) => paper.url === 'https://openreview.net/forum?id=' + slot.id) }));
 </script>
 
 <svelte:head>
@@ -43,6 +50,8 @@
 				<div class="mx-2 text-gray-400">/</div>
 				<NavLink href="#organizers">Organizers & PC Members</NavLink>
 				<div class="mx-2 text-gray-400">/</div>
+				<NavLink href="/papers/">Accepted Papers</NavLink>
+				<div class="mx-2 text-gray-400">/</div>
 				<NavLink href="#call">Call for Papers</NavLink>
 				<div class="mx-2 text-gray-400">/</div>
 				<NavLink href="#sponsors">Sponsors</NavLink>
@@ -72,11 +81,11 @@
 				<tbody>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">8:00 &ndash; 8:20</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Morning Coffee</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Morning Coffee (and Poster Setup)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">8:20 &ndash; 8:30</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Opening Remark</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Introduction and Opening Remarks</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">8:30 &ndash; 9:00</td>
@@ -88,7 +97,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">10:00 &ndash; 10:30</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Coffee Break</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Coffee Break (and Poster Setup)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">10:30 &ndash; 11:00</td>
@@ -100,7 +109,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:45 &ndash; 12:45</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Lunch Break</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Lunch Break (and Poster Setup)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">12:45 &ndash; 13:45</td>
@@ -110,29 +119,19 @@
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">13:45 &ndash; 14:15</td>
 						<td class="w-full border border-gray-300 px-4 py-2"><strong>Keynote Talk 3:</strong> How Do You Grade an AI Scientist? Agent Evaluation from Adaptive Experiments<br>Speaker: Nathan Kallus (Netflix / Cornell)</td>
 					</tr>
-					<tr class="odd:bg-white even:bg-gray-50">
-						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">14:15 &ndash; 14:45</td>
-						<td class="w-full border border-gray-300 px-4 py-2">
-							<strong>Paper Awards Presentations:</strong>
-							<ol class="mb-0 list-decimal list-outside pl-5">
-								<li>
-									<a href="https://openreview.net/forum?id=zIDGD4nf3t" class="underline underline-offset-4 hover:text-black">The Risks and Rewards of User Expressiveness in Revenue-Driven Recommendation</a><br>
-									Rigel Galgana, Yeganeh Ali Mohammadi, Negin Golrezaei
-								</li>
-								<li>
-									<a href="https://openreview.net/forum?id=CnvAVlZwsp" class="underline underline-offset-4 hover:text-black">Cost-Aware Multi-LLM Aggregation under Hierarchical Pitman-Yor Dependence</a><br>
-									Jingkai Huang, Will Ma, Zhengyuan Zhou
-								</li>
-								<li>
-									<a href="https://openreview.net/forum?id=MKSZ4CtkrU" class="underline underline-offset-4 hover:text-black">Hindsight Is 20/20: Making Regret Meaningful in Decision-Focused Learning</a><br>
-									Shammas Ahmed, Vishal Gupta
-								</li>
-							</ol>
-						</td>
-					</tr>
+					{#each awardPresentations as { start, end, paper }}
+						<tr class="odd:bg-white even:bg-gray-50">
+							<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">{start} &ndash; {end}</td>
+							<td class="w-full border border-gray-300 px-4 py-2">
+								<strong>Paper Award:</strong>
+								<a href={paper.url} class="underline underline-offset-4 hover:text-black">{paper.title}</a><br>
+								{paper.authors.join(', ')}
+							</td>
+						</tr>
+					{/each}
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">14:45 &ndash; 15:15</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Coffee Break</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Coffee Break (and Poster Setup)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">15:15 &ndash; 16:15</td>
@@ -294,6 +293,13 @@
 		<div class="text-base">
 			<PCmembers />
 		</div>
+	</Block>
+
+	<Block>
+		<h1 class="mb-6 text-2xl font-bold" id="papers">Accepted Papers</h1>
+		<p class="text-base text-gray-600">
+			<a href="/papers/" class="underline underline-offset-4 hover:text-black">View all accepted papers.</a>
+		</p>
 	</Block>
 
 	<Block>
