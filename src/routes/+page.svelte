@@ -37,13 +37,13 @@
 			<div
 				class="my-2 flex flex-row flex-wrap items-center justify-start font-mono text-sm md:text-base"
 			>
-				<NavLink href="#call">Call for Papers</NavLink>
-				<div class="mx-2 text-gray-400">/</div>
 				<NavLink href="#schedule">Schedule</NavLink>
 				<div class="mx-2 text-gray-400">/</div>
 				<NavLink href="#speakers">Speakers</NavLink>
 				<div class="mx-2 text-gray-400">/</div>
 				<NavLink href="#organizers">Organizers & PC Members</NavLink>
+				<div class="mx-2 text-gray-400">/</div>
+				<NavLink href="#call">Call for Papers</NavLink>
 				<div class="mx-2 text-gray-400">/</div>
 				<NavLink href="#sponsors">Sponsors</NavLink>
 			</div>
@@ -52,13 +52,6 @@
 
 	<Block padding="py-8" class="md:text-justify">
 		<Intro />
-	</Block>
-	
-	<Block>
-		<h1 class="mb-6 text-2xl font-bold" id="call">Call for Papers</h1>	
-		<div class="md:text-justify">
-		<Call />
-		</div>
 	</Block>
 
 	<Block>
@@ -87,11 +80,11 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">8:30 &ndash; 9:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><strong>Keynote Talk 1</strong><br>Speaker: David Simchi-Levi (MIT / Purdue)</td>
+						<td class="w-full border border-gray-300 px-4 py-2"><strong>Keynote Talk 1:</strong> LLMs and Operations Research: A Two-Way Transformation<br>Speaker: David Simchi-Levi (MIT / Purdue)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">9:00 &ndash; 10:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><strong>Poster Session 1</strong></td>
+						<td class="w-full border border-gray-300 px-4 py-2"><strong>Poster Session 1</strong> (Paper ID 2-118)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">10:00 &ndash; 10:30</td>
@@ -107,19 +100,35 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:45 &ndash; 12:45</td>
-						<td class="w-full border border-gray-300 px-4 py-2">Lunch</td>
+						<td class="w-full border border-gray-300 px-4 py-2">Lunch Break</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">12:45 &ndash; 13:45</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><strong>Poster Session 2</strong></td>
+						<td class="w-full border border-gray-300 px-4 py-2"><strong>Poster Session 2</strong> (Paper ID 119-202)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">13:45 &ndash; 14:15</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><strong>Keynote Talk 3</strong><br>Speaker: Nathan Kallus (Netflix / Cornell)</td>
+						<td class="w-full border border-gray-300 px-4 py-2"><strong>Keynote Talk 3:</strong> How Do You Grade an AI Scientist? Agent Evaluation from Adaptive Experiments<br>Speaker: Nathan Kallus (Netflix / Cornell)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">14:15 &ndash; 14:45</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><strong>Paper Awards Presentations</strong></td>
+						<td class="w-full border border-gray-300 px-4 py-2">
+							<strong>Paper Awards Presentations:</strong>
+							<ol class="mb-0 list-decimal list-outside pl-5">
+								<li>
+									<a href="https://openreview.net/forum?id=zIDGD4nf3t" class="underline underline-offset-4 hover:text-black">The Risks and Rewards of User Expressiveness in Revenue-Driven Recommendation</a><br>
+									Rigel Galgana, Yeganeh Ali Mohammadi, Negin Golrezaei
+								</li>
+								<li>
+									<a href="https://openreview.net/forum?id=CnvAVlZwsp" class="underline underline-offset-4 hover:text-black">Cost-Aware Multi-LLM Aggregation under Hierarchical Pitman-Yor Dependence</a><br>
+									Jingkai Huang, Will Ma, Zhengyuan Zhou
+								</li>
+								<li>
+									<a href="https://openreview.net/forum?id=MKSZ4CtkrU" class="underline underline-offset-4 hover:text-black">Hindsight Is 20/20: Making Regret Meaningful in Decision-Focused Learning</a><br>
+									Shammas Ahmed, Vishal Gupta
+								</li>
+							</ol>
+						</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">14:45 &ndash; 15:15</td>
@@ -127,7 +136,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">15:15 &ndash; 16:15</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><strong>Poster Session 3</strong></td>
+						<td class="w-full border border-gray-300 px-4 py-2"><strong>Poster Session 3</strong> (Paper ID 203-297)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">16:15 &ndash; 17:00</td>
@@ -284,6 +293,13 @@
 		<h1 class="mb-4 text-2xl font-bold" id="program_committee">Program Committee Members</h1>
 		<div class="text-base">
 			<PCmembers />
+		</div>
+	</Block>
+
+	<Block>
+		<h1 class="mb-6 text-2xl font-bold" id="call">Call for Papers</h1>
+		<div class="md:text-justify">
+			<Call />
 		</div>
 	</Block>
 
