@@ -4,7 +4,7 @@
 </script>
 
 <svelte:head>
-  <title>Accepted Papers — NeurIPS 2026 ML×OR Workshop</title>
+  <title>Accepted Papers — NeurIPS 2026 Second Workshop on ML×OR</title>
   <meta
     name="description"
     content="Accepted papers for the NeurIPS 2026 Second Workshop on ML×OR."
@@ -20,7 +20,7 @@
       ← Workshop home
     </a>
     <div class="mt-8 mb-4 font-mono text-sm text-gray-500">
-      NeurIPS 2026 · ML×OR
+      NeurIPS 2026 · Second Workshop on ML×OR
     </div>
     <h1 id="papers" class="mb-6 text-2xl font-bold">Accepted Papers</h1>
 

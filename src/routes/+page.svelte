@@ -52,7 +52,7 @@
 				<div class="mx-2 text-gray-400">/</div>
 				<NavLink href="/papers/">Accepted Papers</NavLink>
 				<div class="mx-2 text-gray-400">/</div>
-				<NavLink href="#call">Call for Papers</NavLink>
+				<NavLink href="#call">CFP</NavLink>
 				<div class="mx-2 text-gray-400">/</div>
 				<NavLink href="#sponsors">Sponsors</NavLink>
 			</div>
@@ -105,7 +105,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:00 &ndash; 11:45</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><strong>Panel Discussion 1</strong><br>Milind Tambe (Harvard), Phebe Vayanos (USC), Linwei Xin (Cornell), Lei Ying (University of Michigan)</td>
+						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/178438" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Panel Discussion 1</strong></a><br>Milind Tambe (Harvard), Phebe Vayanos (USC), Linwei Xin (Cornell), Lei Ying (University of Michigan)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:45 &ndash; 12:45</td>
@@ -139,7 +139,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">16:15 &ndash; 17:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><strong>Panel Discussion 2</strong><br>Erick Delage (HEC Montréal), David Shmoys (Cornell), Yao Xie (Georgia Tech), Assaf Zeevi (Columbia)</td>
+						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/178449" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Panel Discussion 2</strong></a><br>Erick Delage (HEC Montréal), David Shmoys (Cornell), Yao Xie (Georgia Tech), Assaf Zeevi (Columbia)</td>
 					</tr>
 				</tbody>
 			</table>
