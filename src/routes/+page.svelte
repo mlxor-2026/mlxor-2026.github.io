@@ -105,7 +105,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:00 &ndash; 11:45</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/178438" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Panel Discussion 1</strong></a><br>Milind Tambe (Harvard), Phebe Vayanos (USC), Linwei Xin (Cornell), Lei Ying (University of Michigan)</td>
+						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/loc/atlanta/178438" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Panel Discussion 1</strong></a><br>Milind Tambe (Harvard), Phebe Vayanos (USC), Linwei Xin (Cornell), Lei Ying (University of Michigan)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:45 &ndash; 12:45</td>
@@ -117,7 +117,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">13:45 &ndash; 14:15</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/178444" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Keynote Talk 3:</strong> How Do You Grade an AI Scientist? Agent Evaluation from Adaptive Experiments</a><br>Speaker: Nathan Kallus (Netflix / Cornell)</td>
+						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/loc/atlanta/178449" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Keynote Talk 3:</strong> How Do You Grade an AI Scientist? Agent Evaluation from Adaptive Experiments</a><br>Speaker: Nathan Kallus (Netflix / Cornell)</td>
 					</tr>
 					{#each awardPresentations as { start, end, paper }}
 						<tr class="odd:bg-white even:bg-gray-50">
