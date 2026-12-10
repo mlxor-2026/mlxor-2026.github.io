@@ -105,7 +105,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:00 &ndash; 11:45</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/loc/atlanta/178438" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Panel Discussion 1</strong></a><br>Milind Tambe (Harvard), Phebe Vayanos (USC), Linwei Xin (Cornell), Lei Ying (University of Michigan)</td>
+						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/loc/atlanta/178438" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Panel Discussion 1</strong></a>: Research directions, practices and impacts in MLxOR<br>Moderator: Enlu Zhou (Georgia Tech)<br>Panels: Milind Tambe (Harvard), Phebe Vayanos (USC), Linwei Xin (Cornell), Lei Ying (University of Michigan)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:45 &ndash; 12:45</td>
@@ -139,7 +139,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">16:15 &ndash; 17:00</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/178449" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Panel Discussion 2</strong></a><br>Erick Delage (HEC Montréal), David Shmoys (Cornell), Yao Xie (Georgia Tech), Assaf Zeevi (Columbia)</td>
+						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/178449" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Panel Discussion 2</strong></a>: The future of OR in the AI era<br>Moderator: Min-hwan Oh (Seoul National University)<br>Panels: Erick Delage (HEC Montréal), David Shmoys (Cornell), Yao Xie (Georgia Tech), Assaf Zeevi (Columbia)</td>
 					</tr>
 				</tbody>
 			</table>
