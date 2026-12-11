@@ -105,7 +105,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:00 &ndash; 11:45</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/loc/atlanta/178438" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Panel Discussion 1</strong></a>: Research directions, practices and impacts in MLxOR<br>Moderator: Enlu Zhou (Georgia Tech)<br>Panels: Milind Tambe (Harvard), Phebe Vayanos (USC), Linwei Xin (Cornell), Lei Ying (University of Michigan)</td>
+						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/loc/atlanta/178438" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Panel Discussion 1</strong></a>: Research directions, practices and impacts in MLxOR<br>Moderator: Enlu Zhou (Georgia Tech)<br>Panels: Milind Tambe (Harvard), Katya Scheinberg (Georgia Tech), Linwei Xin (Cornell), Lei Ying (University of Michigan)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:45 &ndash; 12:45</td>
@@ -194,11 +194,10 @@
 				position="top"
 			></Person>
 			<Person
-				name="Phebe Vayanos"
-				affiliation="University of Southern California"
-				link="https://sites.google.com/usc.edu/phebevayanos/"
-				image="./imgs/phebe.jpg"
-				position="top"
+				name="Katya Scheinberg"
+				affiliation="Georgia Institute of Technology"
+				link="https://www.isye.gatech.edu/users/katya-scheinberg"
+				image="./imgs/katya-scheinberg.jpg"
 			></Person>
 			<Person
 				name="Yao Xie"

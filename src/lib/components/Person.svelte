@@ -4,13 +4,14 @@
 	export let image = '';
 	export let link = '';
 	export let position = 'center';
+	export let imageSize = 'cover';
 </script>
 
 <a href={link} target="_blank" rel="noreferrer" class="inline-block">
 	<div class="flex cursor-pointer flex-col items-center justify-center px-4 py-4">
 		<div
-			class="h-32 w-32 rounded-full border border-gray-300 bg-cover bg-center"
-			style="background-image: url({image}); background-position: {position}"
+			class="h-32 w-32 rounded-full border border-gray-300 bg-white bg-center bg-no-repeat"
+			style="background-image: url({image}); background-position: {position}; background-size: {imageSize}"
 		></div>
 		<div
 			class="mt-2 mb-2 max-w-34 border-gray-300 text-center text-xl underline decoration-gray-300 underline-offset-6 transition hover:decoration-gray-500"
