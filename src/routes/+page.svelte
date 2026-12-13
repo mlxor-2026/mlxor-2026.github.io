@@ -163,6 +163,12 @@
 				image="./imgs/emma.jpg"
 			></Person>
 			<Person
+				name="Andrew Daw"
+				affiliation="University of Southern California"
+				link="https://www.marshall.usc.edu/personnel/andrew-daw"
+				image="./imgs/andrew-daw.jpg"
+			></Person>
+			<Person
 				name="Erick Delage"
 				affiliation="HEC Montréal"
 				link="https://tintin.hec.ca/pages/erick.delage/"
@@ -175,6 +181,12 @@
 				image="./imgs/nathan.jpg"
 			></Person>
 			<Person
+				name="Katya Scheinberg"
+				affiliation="Georgia Institute of Technology"
+				link="https://www.isye.gatech.edu/users/katya-scheinberg"
+				image="./imgs/katya-scheinberg.jpg"
+			></Person>
+			<Person
 				name="David Shmoys"
 				affiliation="Cornell University"
 				link="https://people.orie.cornell.edu/shmoys/"
@@ -185,18 +197,6 @@
 				affiliation="MIT / Purdue University"
 				link="https://slevi1.mit.edu/"
 				image="./imgs/Simchi-Levi.jpg"
-			></Person>
-			<Person
-				name="Andrew Daw"
-				affiliation="University of Southern California"
-				link="https://www.marshall.usc.edu/personnel/andrew-daw"
-				image="./imgs/andrew-daw.jpg"
-			></Person>
-			<Person
-				name="Katya Scheinberg"
-				affiliation="Georgia Institute of Technology"
-				link="https://www.isye.gatech.edu/users/katya-scheinberg"
-				image="./imgs/katya-scheinberg.jpg"
 			></Person>
 			<Person
 				name="Yao Xie"
