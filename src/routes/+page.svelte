@@ -105,7 +105,7 @@
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:00 &ndash; 11:45</td>
-						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/loc/atlanta/178438" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Panel Discussion 1</strong></a>: Research directions, practices and impacts in MLxOR<br>Moderator: Enlu Zhou (Georgia Tech)<br>Panels: Milind Tambe (Harvard), Katya Scheinberg (Georgia Tech), Linwei Xin (Cornell), Lei Ying (University of Michigan)</td>
+						<td class="w-full border border-gray-300 px-4 py-2"><a href="https://neurips.cc/virtual/2026/loc/atlanta/178438" target="_blank" rel="noreferrer" class="underline underline-offset-4 hover:text-black"><strong>Panel Discussion 1</strong></a>: Research directions, practices and impacts in MLxOR<br>Moderator: Enlu Zhou (Georgia Tech)<br>Panels: Andrew Daw (USC), Katya Scheinberg (Georgia Tech), Linwei Xin (Cornell), Lei Ying (University of Michigan)</td>
 					</tr>
 					<tr class="odd:bg-white even:bg-gray-50">
 						<td class="border border-gray-300 px-4 py-2 whitespace-nowrap">11:45 &ndash; 12:45</td>
@@ -187,11 +187,10 @@
 				image="./imgs/Simchi-Levi.jpg"
 			></Person>
 			<Person
-				name="Milind Tambe"
-				affiliation="Harvard University"
-				link="https://teamcore.seas.harvard.edu/tambe/"
-				image="./imgs/tambe.jpg"
-				position="top"
+				name="Andrew Daw"
+				affiliation="University of Southern California"
+				link="https://www.marshall.usc.edu/personnel/andrew-daw"
+				image="./imgs/andrew-daw.jpg"
 			></Person>
 			<Person
 				name="Katya Scheinberg"
